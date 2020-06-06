@@ -11,4 +11,4 @@
 
 #### 유저
 
-* [유저 정보](https://github.com/bokdoll/thecamp/wiki/%F0%9F%99%8B%F0%9F%8F%BC%E2%80%8D%E2%99%82%EF%B8%8F%EA%B5%B0%EC%9D%B8-%EC%A0%95%EB%B3%B4) - ``` /user/:id ```
+* [유저 정보](https://github.com/SOPT-26th-Hackathon-9th/doknip-SERVER/wiki/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4) - ``` /user/:id ```
