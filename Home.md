@@ -7,7 +7,7 @@
 * [상영 중인 영화](https://github.com/SOPT-26th-Hackathon-9th/doknip-SERVER/wiki/%EC%83%81%EC%98%81-%EC%A4%91%EC%9D%B8-%EC%98%81%ED%99%94) - ``` /movie/list/released ``` 
 *  [상영 예정 영화]() - ``` /movie/list/unreleased ```
 * [영화 정보]() - ``` /movie/info/:id ```
-* [비슷한 영화]() - ``` /movie/list/:id ```
+* [비슷한 영화](https://github.com/SOPT-26th-Hackathon-9th/doknip-SERVER/wiki/%EB%B9%84%EC%8A%B7%ED%95%9C-%EC%98%81%ED%99%94) - ``` /movie/list/:id ```
 
 #### 유저
 
